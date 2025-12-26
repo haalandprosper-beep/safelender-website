@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safe Lenders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <h2>SAFE LENDERS</h2>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <!-- Multi-step Form -->
+    <form id="loanForm">
+
+        <!-- Step 1 -->
+        <div class="form-step form-step-active">
+            <h2>Welcome – Step 1 of 7</h2>
+
+            <input type="text" name="firstName" placeholder="First Name" required>
+            <input type="text" name="lastName" placeholder="Last Name" required>
+            <input type="tel" name="phone" placeholder="Mobile Number" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <label class="consent-text">
+                <input type="checkbox" name="consent" required>
+                Check this box to consent to receiving autodialed calls and texts to your mobile phone number
+            </label>
+
+            <div class="buttons">
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="form-step">
+            <h2>Step 2: Address Details</h2>
+
+            <input type="text" name="street" placeholder="Street Address" required>
+            <input type="text" name="city" placeholder="City" required>
+            <input type="text" name="state" placeholder="State" required>
+            <input type="text" name="zip" placeholder="ZIP Code" required>
+            <input type="text" name="country" placeholder="Country" required>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="form-step">
+            <h2>Identity – Step 3 of 7</h2>
+
+            <input type="date" name="dob" required>
+            <input type="text" name="ssn" placeholder="SSN" maxlength="11" required>
+
+            <label>
+                Upload Driver’s License:
+                <input type="file" name="idUpload" required>
+            </label>
+
+            <p><strong>
+                Are you a servicemember or a servicemember’s dependent covered by the Military Lending Act?
+            </strong></p>
+
+            <label>
+                <input type="radio" name="military" value="yes" required> Yes
+            </label><br>
+
+            <label>
+                <input type="radio" name="military" value="no" required> No
+            </label>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="form-step">
+            <h2>Step 4: Income & Payment</h2>
+
+            <input type="text" name="incomeSource" placeholder="Income Source" required>
+
+            <select name="paymentMethod" required>
+                <option value="">Select Payment Method</option>
+                <option value="directDeposit">Direct Deposit</option>
+                <option value="check">Check</option>
+            </select>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="form-step">
+            <h2>Step 5: Income Details</h2>
+
+            <input type="number" name="netIncome" placeholder="Net Income" required>
+            <input type="text" name="frequency" placeholder="Income Frequency" required>
+            <input type="date" name="paycheck1" required>
+            <input type="date" name="paycheck2" required>
+            <input type="date" name="nextPaycheck" required>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="form-step">
+            <h2>Step 6: Bank Information</h2>
+
+            <input type="text" name="routingNumber" placeholder="Routing Number" required>
+            <input type="text" name="accountNumber" placeholder="Account Number" required>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="button" class="btn-next">Next</button>
+            </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="form-step">
+            <h2>Step 7 of 7</h2>
+
+            <p><strong>
+                Note that this form is attached with a refundable fee of $125.
+            </strong></p>
+
+            <div class="buttons">
+                <button type="button" class="btn-prev">Previous</button>
+                <button type="submit">Submit</button>
+            </div>
+        </div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
